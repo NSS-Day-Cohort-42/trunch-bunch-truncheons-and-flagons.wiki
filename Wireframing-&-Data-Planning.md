@@ -2,37 +2,37 @@
 
 ### Wireframe 
 
-<img src="https://raw.githubusercontent.com/NSS-Day-Cohort-42/trunch-bunch-truncheons-and-flagons/master/images/sketchboard/wireframe-v2.png" alt="Wireframe version 2">
+!<img src="https://raw.githubusercontent.com/NSS-Day-Cohort-42/trunch-bunch-truncheons-and-flagons/master/images/sketchboard/wireframe-v2.png" alt="Wireframe version 2">
 
 
 ### Data Structure
->Accessing the server in terminal:`~cd workspace/trunch-bunch-truncheons-and-flagons/api` then `json-server -p 8088 -w database.json`
+**Accessing the server in terminal:** `~cd workspace/trunch-bunch-truncheons-and-flagons/api` then `json-server -p 8088 -w database.json`
 
 >*teams* [
->>{
->>"id": `number`,
->>"name": `string`,
->>"timestamp": `date`
->>},
+>{
+>"id": `number`,
+>"name": `string`,
+>"timestamp": `date`
+>},
 >]
 
 >>*players* [
->>{
->>"id": `number`,
->>"nameFirst": `string`,
->>"nameLast": `string`,
->>"countryOrigin": `string`,
->>"teamId": `teams.teamId`
->>},
+>{
+>"id": `number`,
+>"nameFirst": `string`,
+>"nameLast": `string`,
+>"countryOrigin": `string`,
+>"teamId": `teams.teamId`
+>},
 >]
 
 >*teamScores* [
->>{
->>"id": `number`,
->>"gameScore": `number`,
->>"teamId": `number,
->>"gameTimeStamp": `date
->>},
+>{
+>"id": `number`,
+>"gameScore": `number`,
+>"teamId": `teams.teamId`,
+>"gameTimeStamp": `date`
+>}
 >]
 
 ### eventHub Agreements
