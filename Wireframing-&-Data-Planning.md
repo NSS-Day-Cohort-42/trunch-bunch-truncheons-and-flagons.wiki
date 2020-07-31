@@ -4,8 +4,9 @@
 
 <img src="https://raw.githubusercontent.com/NSS-Day-Cohort-42/trunch-bunch-truncheons-and-flagons/master/images/sketchboard/wireframe-v2.png" alt="Wireframe version 2">
 
+
 ### Data Structure
->Accessing the server in terminal: `json-server -p 8088 -w database.json`
+>Accessing the server in terminal:`~cd workspace/trunch-bunch-truncheons-and-flagons/api` then `json-server -p 8088 -w database.json`
 
 >*teams* [
 >>{
